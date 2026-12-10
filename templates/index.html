@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Main Menu | Trip Reservation System{% endblock %}
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">HACKATHON TRIP</p>
+    <h1>Reserve your bus seat</h1>
+    <p>Choose a seat for the trip. Seat prices depend on the location of the seat.</p>
+    <div class="menu-actions">
+        <a class="button primary" href="{{ url_for('reserve') }}">Reserve a Seat</a>
+        <a class="button secondary" href="{{ url_for('admin_login') }}">Administrator Login</a>
+    </div>
+</section>
+<section class="info-grid">
+    <div class="info-card"><h2>48 seats</h2><p>12 rows with 4 seats in each row.</p></div>
+    <div class="info-card"><h2>$50–$100</h2><p>Seat prices depend on the column you choose.</p></div>
+    <div class="info-card"><h2>Confirmation code</h2><p>Every successful reservation receives a unique code.</p></div>
+</section>
+{% endblock %}

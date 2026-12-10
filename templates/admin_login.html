@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Administrator Login{% endblock %}
+{% block content %}
+<section class="login-wrap panel">
+    <p class="eyebrow">ADMINISTRATION</p><h1>Administrator Login</h1>
+    <p>Log in to manage reservations and view sales.</p>
+    <form method="POST" action="{{ url_for('admin_login') }}">
+        <label for="username">Username</label><input id="username" name="username" autocomplete="username" required>
+        <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button primary full" type="submit">Log In</button>
+    </form>
+    <p class="small muted">Use the administrator account information provided in the project database.</p>
+</section>
+{% endblock %}
